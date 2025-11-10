@@ -1,0 +1,142 @@
+h1 {
+  background-color: blue;
+  font-size: 200%;
+  font-style: italic;
+  color: white; /* el título se ve bien en ambos modos */
+}
+
+/* GENERAL */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fafafa;
+  color: #000; /* texto negro en modo claro */
+}
+
+/* ENCABEZADO */
+header {
+  background-color: #69ff43;  
+  color: rgb(12, 36, 69);
+  text-align: center;
+  padding: 20px;
+  border-bottom: 4px solid #d84315;
+  position: relative;  
+}
+
+header nav {
+  margin-top: 10px;
+}
+
+header nav a {
+  margin: 0 15px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* CONTENIDO PRINCIPAL */
+main {
+  display: flex;
+  margin: 20px;
+}
+
+section {
+  flex: 3;
+  background-color: #fff;
+  padding: 20px;
+  margin-right: 20px;
+  border: 2px solid #ddd;      
+  border-radius: 8px;
+  position: relative;          
+}
+
+article {
+  margin-bottom: 20px;
+  border: 1px solid #ccc;    
+  padding: 15px;
+  border-radius: 6px;
+}
+
+aside {
+  flex: 1;
+  background-color: #fff3e0;
+  padding: 20px;
+  border: 2px solid #ffcc80;  
+  border-radius: 8px;
+  position: relative;
+}
+
+/* Encabezado lateral */
+aside h3 {
+  position: sticky;
+  top: 0;
+  background: #ff7043;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 6px;
+}
+
+/* Etiqueta en secciones */
+section::after {
+  content: "Recetas destacadas";
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #4caf50;
+  color: white;
+  padding: 4px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+article p {
+  position: initial;
+}
+
+/* 🌙 MODO OSCURO */
+body.oscuro {
+  background-color: #1a1a1a; /* fondo oscuro real */
+  color: #f5f5f5; /* texto claro */
+}
+
+body.oscuro header {
+  background-color: #333;
+  color: #fff;
+}
+
+body.oscuro h1 {
+  background-color: #444;
+  color: #fff; /* título visible */
+}
+
+body.oscuro section {
+  background-color: #2a2a2a;
+  border-color: #555;
+}
+
+body.oscuro article {
+  background-color: #333;
+  border-color: #666;
+}
+
+body.oscuro aside {
+  background-color: #2f2f2f;
+  border-color: #777;
+}
+
+body.oscuro footer {
+  background-color: #222;
+  color: #fff;
+}
+
+body.oscuro a {
+  color: #80caff; /* azul claro legible */
+}
+
+body.oscuro a:hover {
+  color: #fff; 
+}
